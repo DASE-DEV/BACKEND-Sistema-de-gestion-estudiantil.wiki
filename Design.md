@@ -16,24 +16,47 @@ Documentación de API: Swagger
 Clean Architecture
 
 ```text
-src/
-├── EduLIM.Api/                
-│   ├── Controllers/            
-│   ├── Program.cs              
-│   └── appsettings.json        
+├── EduLIM.sln
+├── src
+│   ├── EduLIM.Api
+│   │   ├── Controllers/
+│   │   ├── Middleware/
+│   │   ├── Extensions/
+│   │   ├── appsettings.json
+│   │   └── Program.cs
+│   │
+│   ├── EduLIM.Application
+│   │   ├── Services/
+│   │   ├── DTOs/
+│   │   ├── Interfaces/
+│   │   ├── Mapping/
+│   │   ├── Validators/
+│   │   └── Exceptions/
+│   │
+│   ├── EduLIM.Domain
+│   │   ├── Entities/
+│   │   ├── Enums/
+│   │   ├── Exceptions/
+│   │   ├── Interfaces/
+│   │   │   ├── Repositories/
+│   │   │   └── Services/ (Optional Domain Services Interfaces)
+│   │   └── Services/ (Optional Domain Services Implementations)
+│   │
+│   └── EduLIM.Infrastructure
+│       ├── Data/
+│       │   ├── Context/
+│       │   ├── Migrations/
+│       │   └── Configurations/ (EF Core Entity Configurations)
+│       ├── Repositories/
+│       ├── Identity/
+│       ├── Extensions/
+│       └── Services/ (Infrastructure specific services, e.g., concrete JWT service)
 │
-├── EduLIM.Application/      
-│   ├── DTOs/
-│   ├── Interfaces/            
-│   └── Services/
-│
-├── EduLIM.Domain/            
-│   └── Models/
-│
-├── EduLIM.Infrastructure/    
-│   ├── Data/
-│   ├── Repositories/
-│   └── Jwt/
+└── tests
+    └── EduLIM.UnitTests
+        ├── Application.Tests/
+        ├── Domain.Tests/
+        └── Infrastructure.Tests/
 ```
 
 ## Endpoints REST principales
