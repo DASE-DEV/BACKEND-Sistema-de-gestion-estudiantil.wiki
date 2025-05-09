@@ -1,5 +1,11 @@
 # EduLIM API Académica - API para la gestión cursos, programas, profesores y estudiantes del Instituto ELIM.
 
+
+## [Design](Home/Design)
+
+   - Architecture and data flow diagrams.
+   - Design and documentation of the database structure.
+
 # Tecnología del Backend: ASP .NET Core 9
 
 Lenguaje: C#
