@@ -80,3 +80,9 @@ Clean Architecture
 
 # Diseño de la base de datos
 
+![Database Design](https://github.com/DASE-DEV/demo-repository/blob/main/assets/Database_EduLIM.png?raw=true)
+
+### Descripción detallada de cada Tabla
+
+* *Campos principales:*
+    - id:
