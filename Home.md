@@ -1,10 +1,10 @@
 # EduLIM API Académica - API para la gestión cursos, programas, profesores y estudiantes del Instituto ELIM.
 
 
-## [Diseño de la aplicación](Design)
+## - [Diseño de la aplicación](Design)
 
-   - Architecture and data flow diagrams.
-   - Design and documentation of the database structure.
+   - Arquitectura y diagramas.
+   - Diseño y documentación de la estructura de la base de datos.
 
 
 ## Requisitos funcionales del backend
