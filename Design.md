@@ -77,3 +77,6 @@ Clean Architecture
 | Programas     | GET    | `/api/program`      | Programas educativos del instituto   |
 | Programas     | POST   | `/api/program`      | Crear o actualizar un programa       |
 ```
+
+# Diseño de la base de datos
+
