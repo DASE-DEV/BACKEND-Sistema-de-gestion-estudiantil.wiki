@@ -6,6 +6,7 @@
    - Arquitectura y diagramas.
    - Diseño y documentación de la estructura de la base de datos.
 
+## - [Requisitos y diagramas de epicas](Requirements)
 
 ## Requisitos funcionales del backend
 
