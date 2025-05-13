@@ -7,7 +7,7 @@
    - Diseño y documentación de la estructura de la base de datos.
 
 ## - [Requisitos y diagramas de epicas](Requirements)
-
-    - Requisitos Funcionales.
-    - Requisitos no funcionales.
-    - Epicas y sus diagramas.
+   
+   - Requisitos Funcionales.
+   - Requisitos no funcionales.
+   - Epicas y sus diagramas.
